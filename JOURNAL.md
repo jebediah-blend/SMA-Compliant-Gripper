@@ -51,7 +51,7 @@ September 29 - Test Print-
   (I forgot to commit this one then so I did it now)
 
 October 4 - Received First Version-
-  - Received orint from robu.in after nearly a week.
+  - Received print from robu.in after nearly a week.
   - My pessimism was justified
   - 1 mm thick PETG ribs is almost completely rigid, not flexible at all.
   - It may be flexible over longer ribs but not so in ribs that range from 5 mm to 25 mm.
@@ -73,3 +73,10 @@ October 4 - Received First Version-
   - It also includes a brief outline of why I chose a specific design.
 
 Total time -- 0.5 Hours
+
+**10 December - Picked up after a long time, missed out on work due to other commitments**
+  - I spent some time reading about how to actually power the nitinol and control it with a microcontroler
+  - I decided I would use a barrel jack power adapter then use a barrel jack adapter so that I could use jumper wires to be able to control nitinol. The power will go through a mosfet switch so that i could control it using a microcontroller.
+  - The microcontroller give me two advantages: I can control opening and closing in a more intuitive way later in the project, secondly it will limit how long current is applied, thereby ensuring that the wire is not re trained to a different shape.
+
+    Total time -- 2.5 Hours
