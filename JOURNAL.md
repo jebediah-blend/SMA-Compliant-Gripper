@@ -74,7 +74,7 @@ October 4 - Received First Version-
 
 Total time -- 0.5 Hours
 
-**10 December - Picked up after a long time, missed out on work due to other commitments**
+**December 10- Picked up after a long time, missed out on work due to other commitments**
   - I spent some time reading about how to actually power the nitinol and control it with a microcontroler
   - I decided I would use a barrel jack power adapter then use a barrel jack adapter so that I could use jumper wires to be able to control nitinol. The power will go through a mosfet switch so that i could control it using a microcontroller.
   - The microcontroller give me two advantages: I can control opening and closing in a more intuitive way later in the project, secondly it will limit how long current is applied, thereby ensuring that the wire is not re trained to a different shape.
